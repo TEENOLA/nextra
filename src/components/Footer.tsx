@@ -5,7 +5,7 @@ export default function Footer() {
     <footer className="bg-night text-[#C9D4E0]">
       <div className="mx-auto grid max-w-[1240px] gap-10 px-5 pb-10 pt-16 text-sm leading-relaxed md:px-8 lg:grid-cols-[1.4fr_1fr_1fr_1.4fr]">
         <div>
-          <img src="/images/logo-full.jpg" alt="Nextra Technologies Ltd" className="w-48 rounded-xl" />
+          <img src="/images/logo-light.png" alt="Nextra Technologies Ltd" className="w-52" />
           <p className="mt-4">
             Solar energy and surveillance systems, supplied and installed by {company.name}.
           </p>

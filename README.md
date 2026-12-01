@@ -33,7 +33,7 @@ Connect the repo in Netlify, or drag the `dist` folder after `npm run build`. `n
 2. Confirm the installation photos are Nextra's own work, and add more so photos are not repeated.
 3. Replace the placeholder reviews with real ones, or remove `<Reviews />` from `src/App.tsx`.
 4. The contact form opens WhatsApp with the enquiry typed out. To send email instead, change `handleSubmit` in `src/components/Contact.tsx`.
-5. Add the business email in `content.ts` once it is ready. If you want a transparent full logo for the dark footer, replace `public/images/logo-full.jpg`.
+5. Add the business email in `content.ts` once it is ready. The footer logo is `public/images/logo-light.png`, a white-text version made from the transparent logo.
 
 ## Animations
 
@@ -42,4 +42,3 @@ Connect the repo in Netlify, or drag the `dist` folder after `npm run build`. `n
 - FAQ and mobile menu open with a height transition.
 - Buttons and cards lift on hover.
 - All motion is switched off for visitors who set "reduce motion" in their system.
-# nextra
