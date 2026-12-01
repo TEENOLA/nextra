@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-mist font-body text-[#14202E] antialiased;
+  }
+
+  /* Keep anchor targets clear of the floating nav. */
+  section[id] {
+    scroll-margin-top: 96px;
+  }
+
+  :focus-visible {
+    outline: 3px solid #6db2ff;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
