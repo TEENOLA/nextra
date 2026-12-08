@@ -25,7 +25,8 @@ Connect the repo in Netlify, or drag the `dist` folder after `npm run build`. `n
 | `src/hooks/useInView.ts` | The scroll-detection hook behind `Reveal`. |
 | `tailwind.config.js` | Brand colours (from the logo) and fonts. |
 | `public/images/hero.jpg` | Hero and contact-banner background. |
-| `public/images/installs/` | Installation photos used in the hero, about, industries and projects sections. Paths are set in `content.ts`. |
+| `public/images/gallery/` | Photos for the "Our work" gallery. Add a photo here, then add a line to `gallery` in `content.ts`. |
+| `public/images/installs/` | Installation photos used in the hero, about and industries sections. Paths are set in `content.ts`. |
 
 ## Before launch
 

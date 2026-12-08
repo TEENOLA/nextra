@@ -40,7 +40,7 @@ export default function Hero() {
           </a>
         </div>
 
-        <dl className="mt-16 grid max-w-xl animate-fade-up grid-cols-2 gap-6 [animation-delay:600ms] sm:grid-cols-4">
+        <dl className="mt-16 grid max-w-xl animate-fade-up grid-cols-3 gap-6 [animation-delay:600ms]">
           {stats.map((stat) => (
             <div key={stat.label}>
               <dd className="font-heading text-3xl font-bold text-white">{stat.value}</dd>

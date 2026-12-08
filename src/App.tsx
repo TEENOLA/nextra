@@ -1,12 +1,12 @@
 import About from "./components/About";
 import Contact from "./components/Contact";
 import Faq from "./components/Faq";
+import Gallery from "./components/Gallery";
 import FloatingWhatsApp from "./components/FloatingWhatsApp";
 import Footer from "./components/Footer";
 import Hero from "./components/Hero";
 import HowItWorks from "./components/HowItWorks";
 import Industries from "./components/Industries";
-import Projects from "./components/Projects";
 import Reviews from "./components/Reviews";
 import Sizing from "./components/Sizing";
 import Solutions from "./components/Solutions";
@@ -23,7 +23,7 @@ export default function App() {
         <Industries />
         <Solutions />
         <Sizing />
-        <Projects />
+        <Gallery />
         <Reviews />
         <HowItWorks />
         <Faq />

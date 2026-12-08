@@ -97,3 +97,47 @@ export function CloseIcon({ className = "h-5 w-5" }: IconProps) {
     </svg>
   );
 }
+
+export function ArrowRightIcon({ className = "h-4 w-4" }: IconProps) {
+  return (
+    <svg {...baseProps} strokeWidth={2} className={className}>
+      <path d="M5 12h14M13 6l6 6-6 6" />
+    </svg>
+  );
+}
+
+export function ChevronLeftIcon({ className = "h-6 w-6" }: IconProps) {
+  return (
+    <svg {...baseProps} strokeWidth={2} className={className}>
+      <path d="M15 5l-7 7 7 7" />
+    </svg>
+  );
+}
+
+export function ChevronRightIcon({ className = "h-6 w-6" }: IconProps) {
+  return (
+    <svg {...baseProps} strokeWidth={2} className={className}>
+      <path d="M9 5l7 7-7 7" />
+    </svg>
+  );
+}
+
+/** Outline paths for each property type. The keys match `icon` in the industries list. */
+const propertyIconPaths: Record<string, string> = {
+  home: "M3 11l9-8 9 8M5 10v10h14V10M10 20v-6h4v6",
+  shop: "M4 9l1-5h14l1 5M4 9v11h16V9M4 9a2.5 2.5 0 0 0 5 0 2.5 2.5 0 0 0 6 0 2.5 2.5 0 0 0 5 0M10 20v-5h4v5",
+  office: "M5 21V4h9v17M14 9h5v12M3 21h18M8 8h3M8 12h3M8 16h3",
+  school: "M2 9l10-5 10 5-10 5-10-5zM6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5M22 9v6",
+  clinic: "M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM12 8v8M8 12h8",
+  venue: "M12 2v5M10 4.5h4M12 7l6 4v10H6V11l6-4zM10 21v-5a2 2 0 0 1 4 0v5",
+  hotel: "M3 20V9a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v11M3 14h18M3 20v-2M21 20v-2M7 11h4",
+  factory: "M3 21V10l6 4v-4l6 4V6h3v15H3zM7 18h2M12 18h2",
+};
+
+export function PropertyIcon({ name, className = "h-6 w-6" }: { name: string; className?: string }) {
+  return (
+    <svg {...baseProps} className={className}>
+      <path d={propertyIconPaths[name]} />
+    </svg>
+  );
+}
